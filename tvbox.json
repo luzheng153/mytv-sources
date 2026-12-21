@@ -1,5 +1,5 @@
 {
-  "notice": "精选版：量子/光速/红牛/豪华/天涯/最大/无尽/优酷/百度/魔都 十个采集站 + 樱花资源(JS爬虫) + 1080备用。已适配 q215613905/TVBoxOS 首页分类，展示各站全部原始分类，并内置广告域名与 HLS 切片过滤。",
+  "notice": "本配置仅收录樱花、量子、魔都、1080、百度五个原始资源站接口，已适配 q215613905/TVBoxOS 首页分类（展示各站全部原始分类），并内置广告域名屏蔽与 HLS 广告切片过滤规则。",
   "warningText": "所有资源均来自第三方公开采集接口，仅供学习交流，请于24小时内删除。",
   "sites": [
     {
@@ -15,79 +15,7 @@
       "key": "lzzy",
       "name": "量子资源",
       "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "gszy",
-      "name": "光速资源",
-      "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hnzy",
-      "name": "红牛资源",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hhzy",
-      "name": "豪华资源",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "tzzy",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "zdzy",
-      "name": "最大资源",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "wjzy",
-      "name": "无尽资源",
-      "type": 1,
-      "api": "https://api.wujinapi.net/api.php/provide/vod/?ac=list",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "ykzy",
-      "name": "优酷资源",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "bdzy",
-      "name": "百度资源",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "api": "http://lzizy.net/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -96,7 +24,7 @@
       "key": "mdzy",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -108,6 +36,15 @@
       "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
       "searchable": 0,
       "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "bdzy",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://bdzy1.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1
     }
   ],
@@ -184,6 +121,10 @@
       "name": "量子广告",
       "hosts": [
         "lzcdn",
+        "cdnlz",
+        "vip.lz",
+        "hd.lz",
+        "lzizy",
         "lzzy",
         "lziapi"
       ],
@@ -226,28 +167,6 @@
         "1080zyku"
       ],
       "regex": [
-        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}#EXT-X-DISCONTINUITY\\r?\\n",
-        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}(?=#EXT-X-ENDLIST)"
-      ]
-    },
-    {
-      "name": "新版采集站通用去广告",
-      "hosts": [
-        "gsuus",
-        "gszyi",
-        "bfvvs",
-        "ymuuy",
-        "hhuus",
-        "hhwenjian",
-        "tyyszywvod",
-        "zuidazym3u8",
-        "ppqrrs",
-        "ukubf8",
-        "bdzybf",
-        "modujx"
-      ],
-      "regex": [
-        "# ppvod-ad-injected[^\\r\\n]*\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n[\\s\\S]*?#EXT-X-DISCONTINUITY\\r?\\n",
         "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}#EXT-X-DISCONTINUITY\\r?\\n",
         "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}(?=#EXT-X-ENDLIST)"
       ]
