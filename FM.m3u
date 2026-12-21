@@ -1,0 +1,781 @@
+﻿#EXTM3U
+#EXTINF:-1 group-title="央广 CNR",CNR 中国之声
+https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 经济之声
+https://ngcdn001.cnr.cn/live/jjzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 音乐之声
+https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 经典音乐广播
+https://ngcdn001.cnr.cn/live/dszs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 中华之声
+https://ngcdn001.cnr.cn/live/zhzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 神州之声
+https://ngcdn001.cnr.cn/live/szzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 华夏之声
+https://ngcdn001.cnr.cn/live/hxzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 香港之声
+https://ngcdn001.cnr.cn/live/xgzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 民族之声
+https://ngcdn001.cnr.cn/live/mzzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 文艺之声
+https://ngcdn001.cnr.cn/live/wyzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 老年之声
+https://ngcdn001.cnr.cn/live/lnzs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 中国乡村之声
+https://ngcdn001.cnr.cn/live/xczs/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 藏语广播
+https://ngcdn001.cnr.cn/live/zygb/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 维语广播
+https://ngcdn001.cnr.cn/live/wygb/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 中国交通广播
+https://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CNR 哈语广播
+https://ngcdn001.cnr.cn/live/hygb/index.m3u8
+#EXTINF:-1 group-title="央广 CNR",CRI英语环球广播 China Plus Radio
+http://sk.cri.cn/am846.m3u8
+#EXTINF:-1 group-title="央广 CNR",CRI南海之声
+http://sk.cri.cn/nhzs.m3u8
+#EXTINF:-1 group-title="央广 CNR",CRI粤语国际
+http://sk.cri.cn/hxfh.m3u8
+#EXTINF:-1 group-title="央广 CNR",CRI华语环球广播
+http://sk.cri.cn/hyhq.m3u8
+#EXTINF:-1 group-title="央广 CNR",CRI环球资讯广播
+https://satellitepull.cnr.cn/live/wxhqzx01/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",阿拉善汉语广播
+https://satellitepull.cnr.cn/live/wx32nmgalshygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",阿拉善蒙语广播
+https://satellitepull.cnr.cn/live/wx32nmgalsmygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽故事广播
+https://satellitepull.cnr.cn/live/wxahxspsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽交通广播
+https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽经济广播
+https://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽旅游广播·高速之声
+https://satellitepull.cnr.cn/live/wxahlygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽生活广播·城市之声
+https://satellitepull.cnr.cn/live/wxahshgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽戏曲广播·动听995
+https://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",安徽之声
+https://satellitepull.cnr.cn/live/wxahxxgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",巴渝之声 FM104.5
+http://ls.qingting.fm/live/3545693.m3u8
+#EXTINF:-1 group-title="省市广播",保定交通广播 FM104.8
+http://ls.qingting.fm/live/28140.m3u8
+#EXTINF:-1 group-title="省市广播",保定新闻广播 FM93.7
+http://ls.qingting.fm/live/3701149.m3u8
+#EXTINF:-1 group-title="省市广播",保山综合广播 FM98.7
+http://ls.qingting.fm/live/3702178.m3u8
+#EXTINF:-1 group-title="省市广播",北京城市广播
+http://ls.qingting.fm/live/345.m3u8
+#EXTINF:-1 group-title="省市广播",北京交通广播 FM103.9
+http://live.xmcdn.com/live/93/64.m3u8
+#EXTINF:-1 group-title="省市广播",北京文艺广播 FM87.6
+http://live.xmcdn.com/live/94/64.m3u8
+#EXTINF:-1 group-title="省市广播",北京新闻广播 FM100.6
+http://ls.qingting.fm/live/339.m3u8
+#EXTINF:-1 group-title="省市广播",常州交通广播 FM90
+http://ls.qingting.fm/live/2796.m3u8
+#EXTINF:-1 group-title="省市广播",郴州综合广播 FM99.2
+http://ls.qingting.fm/live/76765.m3u8
+#EXTINF:-1 group-title="省市广播",沉阳都市广播 FM92.1
+http://ls.qingting.fm/live/1099.m3u8
+#EXTINF:-1 group-title="省市广播",沉阳新闻广播 FM104.5
+http://ls.qingting.fm/live/23891.m3u8
+#EXTINF:-1 group-title="省市广播",重庆都市广播 FM93.8
+http://live.xmcdn.com/live/132/64.m3u8
+#EXTINF:-1 group-title="省市广播",重庆交通广播 FM95.5
+http://live.xmcdn.com/live/130/64.m3u8
+#EXTINF:-1 group-title="省市广播",重庆新闻广播 FM96.8
+http://live.xmcdn.com/live/128/64.m3u8
+#EXTINF:-1 group-title="省市广播",楚天交通广播
+https://satellitepull.cnr.cn/live/wx32hubctjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",大象资讯台
+https://stream.hndt.com/live/nongcun/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",第一财经
+http://lhttp.qingting.fm/live/276/64k.mp3
+#EXTINF:-1 group-title="省市广播",东广新闻台 FM90.9
+http://ls.qingting.fm/live/275.m3u8
+#EXTINF:-1 group-title="省市广播",福建东南广播
+https://satellitepull.cnr.cn/live/wx32fjdngb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",福建都市广播·私家车987
+https://satellitepull.cnr.cn/live/wx32fjdndsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",福建交通广播 FM100.7
+http://live.xmcdn.com/live/790/64.m3u8
+#EXTINF:-1 group-title="省市广播",福建经济广播 FM96.1
+http://live.xmcdn.com/live/789/64.m3u8
+#EXTINF:-1 group-title="省市广播",福建私家车广播 FM98.7
+http://live.xmcdn.com/live/793/64.m3u8
+#EXTINF:-1 group-title="省市广播",福建新闻广播 FM103.6
+http://live.xmcdn.com/live/792/64.m3u8
+#EXTINF:-1 group-title="省市广播",福州交通之声
+http://live.zohi.tv/audio/s10001-FM876/index.m3u8
+#EXTINF:-1 group-title="省市广播",福州新闻广播
+http://live.zohi.tv/audio/s10001-FM944/index.m3u8
+#EXTINF:-1 group-title="省市广播",福州左海之声
+http://live.zohi.tv/audio/s10001-FM901/index.m3u8
+#EXTINF:-1 group-title="省市广播",甘肃经济广播
+https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",甘肃新闻综合广播 FM96.1
+http://live.xmcdn.com/live/287/64.m3u8
+#EXTINF:-1 group-title="省市广播",广东城市之声SunFM爱车 FM103.6
+http://ls.qingting.fm/live/469.m3u8
+#EXTINF:-1 group-title="省市广播",广东股市广播 FM95.3
+http://ls.qingting.fm/live/4847.m3u8
+#EXTINF:-1 group-title="省市广播",广东南方生活广播 FM93.6
+http://live.xmcdn.com/live/249/64.m3u8
+#EXTINF:-1 group-title="省市广播",广东文体广播 FM107.7
+http://ls.qingting.fm/live/471.m3u8
+#EXTINF:-1 group-title="省市广播",广东新闻频道 FM91.4
+http://live.xmcdn.com/live/245/64.m3u8
+#EXTINF:-1 group-title="省市广播",广东羊城交通广播 FM105.2
+http://live.xmcdn.com/live/248/64.m3u8
+#EXTINF:-1 group-title="省市广播",广东优悦广播(南粤) FM105.7
+http://ls.qingting.fm/live/470.m3u8
+#EXTINF:-1 group-title="省市广播",广东珠江经济台 FM97.4
+http://live.xmcdn.com/live/252/64.m3u8
+#EXTINF:-1 group-title="省市广播",广西北部湾之声
+https://satellitepull.cnr.cn/live/wx32gxdwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",广西交通广播
+https://satellitepull.cnr.cn/live/wx32gxjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",广西交通台 FM100.3
+http://ls.qingting.fm/live/1758.m3u8
+#EXTINF:-1 group-title="省市广播",广西教育广播
+https://satellitepull.cnr.cn/live/wx32gbjyshgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",广西女主播电台 FM97.0
+http://ls.qingting.fm/live/1754.m3u8
+#EXTINF:-1 group-title="省市广播",广西私家车930 FM93.0
+http://ls.qingting.fm/live/1756.m3u8
+#EXTINF:-1 group-title="省市广播",广西新闻910 FM91.0
+http://ls.qingting.fm/live/1753.m3u8
+#EXTINF:-1 group-title="省市广播",广西综合广播
+https://satellitepull.cnr.cn/live/wx32gxrmgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",广州花都广播 FM100.5
+http://ls.qingting.fm/live/1263.m3u8
+#EXTINF:-1 group-title="省市广播",广州交通电台 FM106.1
+http://ls.qingting.fm/live/4955.m3u8
+#EXTINF:-1 group-title="省市广播",广州新闻电台 FM96.2
+http://live.xmcdn.com/live/256/64.m3u8
+#EXTINF:-1 group-title="省市广播",贵州电台交通广播 FM95.2
+http://ls.qingting.fm/live/23927.m3u8
+#EXTINF:-1 group-title="省市广播",贵州故事广播
+https://satellitepull.cnr.cn/live/wx32gzgsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",贵州经济广播
+https://satellitepull.cnr.cn/live/wx32gzjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",贵州旅游广播
+https://satellitepull.cnr.cn/live/wx32gzlygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",贵州综合广播
+https://satellitepull.cnr.cn/live/wx32gzwxwzhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",海南国际旅游之声 FM103.8
+http://ls.qingting.fm/live/1862.m3u8
+#EXTINF:-1 group-title="省市广播",海南交通广播 FM100
+http://ls.qingting.fm/live/4911.m3u8
+#EXTINF:-1 group-title="省市广播",海南民生广播 FM101
+http://ls.qingting.fm/live/1511803.m3u8
+#EXTINF:-1 group-title="省市广播",海南新闻广播 FM88.6
+http://ls.qingting.fm/live/1861.m3u8
+#EXTINF:-1 group-title="省市广播",河北故事广播 FM107.9
+http://ls.qingting.fm/live/1645.m3u8
+#EXTINF:-1 group-title="省市广播",河北交通广播
+https://satellitepull.cnr.cn/live/wxhebjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河北经济广播
+https://satellitepull.cnr.cn/live/wxhebjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河北旅游广播 AM603
+http://ls.qingting.fm/live/1651.m3u8
+#EXTINF:-1 group-title="省市广播",河北农民广播 AM558
+http://ls.qingting.fm/live/1650.m3u8
+#EXTINF:-1 group-title="省市广播",河北生活广播
+https://satellitepull.cnr.cn/live/wxhebshgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河北私家车广播 FM90.7
+http://ls.qingting.fm/live/4868.m3u8
+#EXTINF:-1 group-title="省市广播",河北文艺广播
+https://satellitepull.cnr.cn/live/wxhebwygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河北新闻广播 FM104.3
+http://ls.qingting.fm/live/1644.m3u8
+#EXTINF:-1 group-title="省市广播",河北综合广播
+https://satellitepull.cnr.cn/live/wxhebzhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南交通广播
+https://stream.hndt.com/live/jiaotong/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南教育广播
+https://stream.hndt.com/live/jiaoyu/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南经济广播
+https://stream.hndt.com/live/jingji/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南戏曲广播
+https://stream.hndt.com/live/yule/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南新闻广播
+https://stream.hndt.com/live/xinwen/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南信息广播
+https://stream.hndt.com/live/leling/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",河南音乐广播
+https://stream.hndt.com/live/yinyue/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",鹤山电台104.7
+http://ls.qingting.fm/live/1286.m3u8
+#EXTINF:-1 group-title="省市广播",黑龙江朝鲜语广播
+https://satellitepull.cnr.cn/live/wx32hljcygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",黑龙江都市女性广播
+https://satellitepull.cnr.cn/live/wx32hljnxgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",黑龙江高校广播
+https://satellitepull.cnr.cn/live/wx32hljgxgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",黑龙江老年少儿广播·爱家调频
+https://satellitepull.cnr.cn/live/wx32hljajgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",衡阳交通广播 FM101.8
+http://ls.qingting.fm/live/5079921.m3u8
+#EXTINF:-1 group-title="省市广播",衡阳新闻广播 FM98.9
+http://ls.qingting.fm/live/5079970.m3u8
+#EXTINF:-1 group-title="省市广播",呼和浩特交通广播 FM107.4
+http://ls.qingting.fm/live/2218715.m3u8
+#EXTINF:-1 group-title="省市广播",呼和浩特新闻综合广播 FM92.9
+http://ls.qingting.fm/live/2218711.m3u8
+#EXTINF:-1 group-title="省市广播",呼伦贝尔汉语广播
+https://satellitepull.cnr.cn/live/wx32nmghlbehygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",呼伦贝尔蒙语广播
+https://satellitepull.cnr.cn/live/wx32nmghlbemygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",湖北之声
+https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",湖州交通文艺广播 FM98.5
+http://ls.qingting.fm/live/2811.m3u8
+#EXTINF:-1 group-title="省市广播",湖州经济广播 FM103.5
+http://ls.qingting.fm/live/2812.m3u8
+#EXTINF:-1 group-title="省市广播",湖州综合广播 湖州之声 FM05
+http://ls.qingting.fm/live/2810.m3u8
+#EXTINF:-1 group-title="省市广播",惠州新闻综合广播 FM100
+http://ls.qingting.fm/live/5016.m3u8
+#EXTINF:-1 group-title="省市广播",济南故事广播 FM104.3
+http://ls.qingting.fm/live/1672.m3u8
+#EXTINF:-1 group-title="省市广播",济南经济广播 FM90.9
+http://ls.qingting.fm/live/1668.m3u8
+#EXTINF:-1 group-title="省市广播",济南私家车广播 FM93.6
+http://ls.qingting.fm/live/1670.m3u8
+#EXTINF:-1 group-title="省市广播",江苏财经广播
+https://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",江苏故事广播
+https://satellitepull.cnr.cn/live/wx32jsgsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",江苏健康广播 AM846
+http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8
+#EXTINF:-1 group-title="省市广播",江苏交通广播 FM101.1
+http://ls.qingting.fm/live/4054.m3u8
+#EXTINF:-1 group-title="省市广播",江苏金陵之声
+http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8
+#EXTINF:-1 group-title="省市广播",江苏文艺广播
+https://satellitepull.cnr.cn/live/wx32jswygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",江苏新闻广播 FM93.7
+http://ls.qingting.fm/live/4944.m3u8
+#EXTINF:-1 group-title="省市广播",江苏新闻综合广播
+https://satellitepull.cnr.cn/live/wx32jsxwzhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",九江交通广播 FM88.4 FM88.9
+http://ls.qingting.fm/live/2785094.m3u8
+#EXTINF:-1 group-title="省市广播",开州之声
+http://183.64.174.171:10124/tlgb.m3u8
+#EXTINF:-1 group-title="省市广播",昆明汽车广播 FM95.4
+http://ls.qingting.fm/live/1936.m3u8
+#EXTINF:-1 group-title="省市广播",昆明阳光广播
+http://ls.qingting.fm/live/1934.m3u8
+#EXTINF:-1 group-title="省市广播",昆明资讯频率
+http://ls.qingting.fm/live/1937.m3u8
+#EXTINF:-1 group-title="省市广播",拉萨人民广播电台 FM91.4
+http://ls.qingting.fm/live/3244137.m3u8
+#EXTINF:-1 group-title="省市广播",辽宁交通广播
+https://satellitepull.cnr.cn/live/wxlnjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",辽宁经济广播
+https://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",辽宁乡村广播
+https://satellitepull.cnr.cn/live/wxlnxcgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",辽宁之声
+https://satellitepull.cnr.cn/live/wxlnzhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",龙广交通广播 FM99.8
+http://ls.qingting.fm/live/4973.m3u8
+#EXTINF:-1 group-title="省市广播",龙广青苹果之声 FM104.6
+http://ls.qingting.fm/live/4976.m3u8
+#EXTINF:-1 group-title="省市广播",龙广新闻广播 FM94.6
+http://ls.qingting.fm/live/4974.m3u8
+#EXTINF:-1 group-title="省市广播",梅州新闻广播 FM94.8
+http://ls.qingting.fm/live/24173.m3u8
+#EXTINF:-1 group-title="省市广播",南通交通广播 FM92.9
+http://ls.qingting.fm/live/2216385.m3u8
+#EXTINF:-1 group-title="省市广播",南通新闻广播 FM97.0
+http://ls.qingting.fm/live/1611381.m3u8
+#EXTINF:-1 group-title="省市广播",内蒙古蒙语对外广播草原之声
+https://satellitepull.cnr.cn/live/wx32nmgdwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",内蒙古蒙语新闻综合广播
+https://satellitepull.cnr.cn/live/wx32nmgmygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",内蒙古农村牧区广播绿野之声
+https://satellitepull.cnr.cn/live/wx32nmglyzs/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",内蒙古新闻广播
+https://satellitepull.cnr.cn/live/wx32nmghyzhxwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",宁夏新闻广播
+https://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",寧波交通广播 FM93.9
+http://ls.qingting.fm/live/1140.m3u8
+#EXTINF:-1 group-title="省市广播",寧夏交通广播 FM98.4
+http://ls.qingting.fm/live/1840.m3u8
+#EXTINF:-1 group-title="省市广播",黔西南金州之声 FM107.9
+http://ls.qingting.fm/live/5045.m3u8
+#EXTINF:-1 group-title="省市广播",青岛故事广播 FM95.2
+http://ls.qingting.fm/live/4956.m3u8
+#EXTINF:-1 group-title="省市广播",青岛交通广播 FM89.7
+http://ls.qingting.fm/live/1676.m3u8
+#EXTINF:-1 group-title="省市广播",青岛西海岸城市生活广播 FM92.6
+http://ls.qingting.fm/live/33446.m3u8
+#EXTINF:-1 group-title="省市广播",青岛新闻广播 FM107.6
+http://ls.qingting.fm/live/1673.m3u8
+#EXTINF:-1 group-title="省市广播",青海经济广播
+https://satellitepull.cnr.cn/live/wx32qhjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",青海新闻综合广播
+https://satellitepull.cnr.cn/live/wx32qhwxzhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",山东交通广播
+https://satellitepull.cnr.cn/live/wxsdjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",山东经济广播
+https://satellitepull.cnr.cn/live/wxsdjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",山东女主播电台 FM97.5
+http://ls.qingting.fm/live/60258.m3u8
+#EXTINF:-1 group-title="省市广播",山东体育休闲广播
+https://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",山东乡村广播
+https://satellitepull.cnr.cn/live/wxsdxcgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",山东新闻广播 FM95
+http://ls.qingting.fm/live/60180.m3u8
+#EXTINF:-1 group-title="省市广播",陕西交通广播
+https://satellitepull.cnr.cn/live/wxsxxjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",陕西经济广播·896汽车调频
+https://satellitepull.cnr.cn/live/wxsxxjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",陕西农村广播
+https://satellitepull.cnr.cn/live/wxsxxncgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",陕西新闻广播
+https://satellitepull.cnr.cn/live/wxsxxxwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",上海第一财经广播
+https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",上海新闻广播
+http://lhttp.qingting.fm/live/270/64k.mp3
+#EXTINF:-1 group-title="省市广播",上海长三角之声
+https://satellitepull.cnr.cn/live/wx32dfgbdt/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",绍兴交通广播
+http://live.shaoxing.com.cn/audio/s10001-jt2/index.m3u8
+#EXTINF:-1 group-title="省市广播",绍兴之声
+http://live.shaoxing.com.cn/audio/s10001-xw1/index.m3u8
+#EXTINF:-1 group-title="省市广播",深圳快乐1062(交通广播)
+http://ls.qingting.fm/live/1272.m3u8
+#EXTINF:-1 group-title="省市广播",深圳私家车广播 FM94.2
+http://ls.qingting.fm/live/1273.m3u8
+#EXTINF:-1 group-title="省市广播",私家车999
+https://stream.hndt.com/live/sijiache/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",四川交通广播
+https://satellitepull.cnr.cn/live/wxscjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",四川民族广播 AM954
+http://ls.qingting.fm/live/1115.m3u8
+#EXTINF:-1 group-title="省市广播",四川新闻综合广播 FM98.1
+http://ls.qingting.fm/live/4906.m3u8
+#EXTINF:-1 group-title="省市广播",四川综合广播四川之声
+https://satellitepull.cnr.cn/live/wxsczhgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",太原交通广播 FM107
+http://ls.qingting.fm/live/4900.m3u8
+#EXTINF:-1 group-title="省市广播",太原私家车Radio FM104.4
+http://ls.qingting.fm/live/4018.m3u8
+#EXTINF:-1 group-title="省市广播",太原新闻广播 FM91.2
+http://ls.qingting.fm/live/23873.m3u8
+#EXTINF:-1 group-title="省市广播",万盛旅游交通广播 FM92.2
+http://ls.qingting.fm/live/5359760.m3u8
+#EXTINF:-1 group-title="省市广播",潍坊私家车广播 FM93.3
+http://ls.qingting.fm/live/84511.m3u8
+#EXTINF:-1 group-title="省市广播",潍坊新闻广播 FM100.2
+http://ls.qingting.fm/live/60358.m3u8
+#EXTINF:-1 group-title="省市广播",温州交通广播 FM103.9
+http://ls.qingting.fm/live/23863.m3u8
+#EXTINF:-1 group-title="省市广播",温州经济生活广播 FM88.8
+http://ls.qingting.fm/live/23867.m3u8
+#EXTINF:-1 group-title="省市广播",温州绿色之声 FM93.8
+http://ls.qingting.fm/live/1158.m3u8
+#EXTINF:-1 group-title="省市广播",温州新闻广播 FM94.9
+http://ls.qingting.fm/live/23861.m3u8
+#EXTINF:-1 group-title="省市广播",无锡交通广播 FM106.9
+http://ls.qingting.fm/live/2780.m3u8
+#EXTINF:-1 group-title="省市广播",无锡新闻广播 FM93.7
+http://ls.qingting.fm/live/2777.m3u8
+#EXTINF:-1 group-title="省市广播",西安交通广播 FM104.3
+http://ls.qingting.fm/live/1611.m3u8
+#EXTINF:-1 group-title="省市广播",西安新闻广播 FM95.0
+http://ls.qingting.fm/live/1610.m3u8
+#EXTINF:-1 group-title="省市广播",西寧交通频率
+http://ls.qingting.fm/live/3400408.m3u8
+#EXTINF:-1 group-title="省市广播",西寧新闻频率
+http://ls.qingting.fm/live/3400403.m3u8
+#EXTINF:-1 group-title="省市广播",锡林郭勒汉语广播
+https://satellitepull.cnr.cn/live/wx32nmgxlglhygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",锡林郭勒蒙语广播
+https://satellitepull.cnr.cn/live/wx32nmgxlglmygb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",咸阳城市之声 FM100.7
+http://ls.qingting.fm/live/3559664.m3u8
+#EXTINF:-1 group-title="省市广播",襄阳交通广播 FM89.0
+http://ls.qingting.fm/live/1307.m3u8
+#EXTINF:-1 group-title="省市广播",新疆交通广播 FM94.9
+http://ls.qingting.fm/live/1910.m3u8
+#EXTINF:-1 group-title="省市广播",新疆蒙古语广播
+http://ls.qingting.fm/live/1903.m3u8
+#EXTINF:-1 group-title="省市广播",新疆私家车广播
+https://satellitepull.cnr.cn/live/wxxjsjcgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",新疆维吾尔语交通文艺广播
+http://ls.qingting.fm/live/78923.m3u8
+#EXTINF:-1 group-title="省市广播",新疆新闻广播 FM96.1
+http://ls.qingting.fm/live/1902.m3u8
+#EXTINF:-1 group-title="省市广播",延边文艺生活广播
+https://satellitepull.cnr.cn/live/wxybwyshgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",阳泉交通广播
+http://ls.qingting.fm/live/4592896.m3u8?aac
+#EXTINF:-1 group-title="省市广播",阳泉新闻综合广播
+http://ls.qingting.fm/live/5876899.m3u8?aac
+#EXTINF:-1 group-title="省市广播",阳信人民广播电台 FM103.4
+http://ls.qingting.fm/live/2915753.m3u8
+#EXTINF:-1 group-title="省市广播",岳阳交通广播 FM106.1
+http://ls.qingting.fm/live/88931.m3u8
+#EXTINF:-1 group-title="省市广播",岳阳新闻综合广播
+http://ls.qingting.fm/live/88933.m3u8
+#EXTINF:-1 group-title="省市广播",云南国际广播
+https://satellitepull.cnr.cn/live/wxynsegb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",云南交通广播 FM91.8
+http://ls.qingting.fm/live/1928.m3u8
+#EXTINF:-1 group-title="省市广播",云南交通之声
+https://satellitepull.cnr.cn/live/wxynjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",云南经济广播 私家车 FM88.7
+http://ls.qingting.fm/live/1927.m3u8
+#EXTINF:-1 group-title="省市广播",云南经济广播·私家车电台
+https://satellitepull.cnr.cn/live/wxynjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",云南民族广播
+https://satellitepull.cnr.cn/live/wxynmzgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",云南民族广播 SW7210
+http://ls.qingting.fm/live/1933.m3u8
+#EXTINF:-1 group-title="省市广播",云南新闻广播
+https://satellitepull.cnr.cn/live/wxynxwgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",长沙城市之声 FM101.7
+http://ls.qingting.fm/live/4237.m3u8
+#EXTINF:-1 group-title="省市广播",长沙新闻广播 FM105.0
+http://ls.qingting.fm/live/4877.m3u8
+#EXTINF:-1 group-title="省市广播",长治交通文艺广播 FM94.9
+http://ls.qingting.fm/live/2669405.m3u8
+#EXTINF:-1 group-title="省市广播",长治新闻综合广播(幸福广播) FM94.3
+http://ls.qingting.fm/live/2702863.m3u8
+#EXTINF:-1 group-title="省市广播",浙江财富广播 FM95
+http://ls.qingting.fm/live/4519.m3u8
+#EXTINF:-1 group-title="省市广播",浙江城市之声
+https://satellitepull.cnr.cn/live/wxzjcszs/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",浙江交通之声
+https://satellitepull.cnr.cn/live/wxzjjtgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",浙江经济广播
+https://satellitepull.cnr.cn/live/wxzjjjgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",浙江旅游之声
+https://satellitepull.cnr.cn/live/wxzj1045/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",浙江民生资讯广播
+https://satellitepull.cnr.cn/live/wxzjmsgb/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",浙江女主播电台 FM104.5
+http://ls.qingting.fm/live/4524.m3u8
+#EXTINF:-1 group-title="省市广播",浙江之声
+https://satellitepull.cnr.cn/live/wxzjzs/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",郑州车道931
+http://ls.qingting.fm/live/1221.m3u8
+#EXTINF:-1 group-title="省市广播",郑州活力944
+http://ls.qingting.fm/live/4921.m3u8
+#EXTINF:-1 group-title="省市广播",郑州经典广播 FM107.9
+http://ls.qingting.fm/live/1223.m3u8
+#EXTINF:-1 group-title="省市广播",郑州汽车广播 FM91.2
+http://ls.qingting.fm/live/1211.m3u8
+#EXTINF:-1 group-title="省市广播",郑州私家车 FM91.8
+http://ls.qingting.fm/live/1222.m3u8
+#EXTINF:-1 group-title="省市广播",郑州新闻广播 FM98.6
+http://ls.qingting.fm/live/1220.m3u8
+#EXTINF:-1 group-title="省市广播",珠海电台先锋951
+http://ls.qingting.fm/live/1274.m3u8
+#EXTINF:-1 group-title="省市广播",Big Radio
+https://stream.hndt.com/live/gudian/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",My Radio
+https://stream.hndt.com/live/yingshi/playlist.m3u8
+#EXTINF:-1 group-title="省市广播",PlayFM 89.7
+https://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
+#EXTINF:-1 group-title="省市广播",SDBA Classics 94.7 Shanghai
+https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196
+#EXTINF:-1 group-title="音乐广播",.听梦想FM（原态度电台）
+https://live.ximalaya.com/radio-first-page-app/live/1015/64.m3u8
+#EXTINF:-1 group-title="音乐广播",50首经典古典音乐
+https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3
+#EXTINF:-1 group-title="音乐广播",80后音悦台
+https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts
+#EXTINF:-1 group-title="音乐广播",891线上音乐台
+https://live.fm891.net/96k.aac
+#EXTINF:-1 group-title="音乐广播",891线上音乐台 高清
+https://live.fm891.net/192k.aac
+#EXTINF:-1 group-title="音乐广播",安徽音乐广播
+https://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",保定经典964汽车音乐广播
+http://ls.qingting.fm/live/2227017.m3u8
+#EXTINF:-1 group-title="音乐广播",北京好音乐 FM95.9
+http://ls.qingting.fm/live/2131011.m3u8
+#EXTINF:-1 group-title="音乐广播",北京音乐广播 FM97.4
+http://live.xmcdn.com/live/95/64.m3u8
+#EXTINF:-1 group-title="音乐广播",郴州音乐交通广播 FM102.8
+http://ls.qingting.fm/live/86747.m3u8
+#EXTINF:-1 group-title="音乐广播",沉阳音乐广播 路上好朋友 FM98.6
+http://ls.qingting.fm/live/1101.m3u8
+#EXTINF:-1 group-title="音乐广播",重庆音乐广播
+https://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",福州音乐广播
+http://live.zohi.tv/audio/s10001-FM893/index.m3u8
+#EXTINF:-1 group-title="音乐广播",甘肃都市调频
+https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",甘肃青春调频
+https://satellitepull.cnr.cn/live/wxgsqcgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",广东音乐之声
+https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",广西经济广播·女主播电台
+https://satellitepull.cnr.cn/live/wx32gxjjgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",广西音乐广播
+https://satellitepull.cnr.cn/live/wx32gxwygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",广西音乐台 FM95.0
+http://ls.qingting.fm/live/4875.m3u8
+#EXTINF:-1 group-title="音乐广播",广州 MYFM 88.0 (都市生活)
+http://ls.qingting.fm/live/52712.m3u8
+#EXTINF:-1 group-title="音乐广播",广州汽车音乐电台 FM102.7
+http://live.xmcdn.com/live/257/64.m3u8
+#EXTINF:-1 group-title="音乐广播",贵州都市广播
+https://satellitepull.cnr.cn/live/wx32gzqcgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",贵州音乐广播
+https://satellitepull.cnr.cn/live/wx32gzyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",海口音乐广播
+http://ls.qingting.fm/live/23859.m3u8
+#EXTINF:-1 group-title="音乐广播",海南音乐广播
+https://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",河北音乐广播
+https://satellitepull.cnr.cn/live/wxhebyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",鹤壁交通音乐广播 FM93.5
+http://ls.qingting.fm/live/3032681.m3u8
+#EXTINF:-1 group-title="音乐广播",黑龙江音乐广播
+https://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",湖北经典音乐广播
+https://satellitepull.cnr.cn/live/wx32hubyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",湖南音乐之声·芒果音乐台
+http://a.live.hnradio.com/yypd/radio120k_yypd.m3u8?auth_key=1588751172-0-0-d97b858279c1c86650172b9913ea4af2
+#EXTINF:-1 group-title="音乐广播",怀集音乐之声
+https://ls-hw.qtfm.cn/live/4804/24k.m3u8?format=aac
+#EXTINF:-1 group-title="音乐广播",怀旧音乐广播
+https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
+#EXTINF:-1 group-title="音乐广播",惠州音乐广播 FM90.7
+http://ls.qingting.fm/live/2212959.m3u8
+#EXTINF:-1 group-title="音乐广播",江苏经典流行音乐广播
+https://satellitepull.cnr.cn/live/wx32jsjdlxyy/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",江苏音乐广播
+https://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",江西音乐广播
+https://satellitepull.cnr.cn/live/wx32jiangxyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",两广之声音乐台
+https://ls-hw.qtfm.cn/live/20500149/64k.m3u8?format=aac
+#EXTINF:-1 group-title="音乐广播",辽宁经典音乐广播
+https://satellitepull.cnr.cn/live/wxlnwygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",龙广音乐广播 FM95.8
+http://ls.qingting.fm/live/4969.m3u8
+#EXTINF:-1 group-title="音乐广播",南寧交通音乐广播 FM107.4
+http://ls.qingting.fm/live/80793.m3u8?aac
+#EXTINF:-1 group-title="音乐广播",内蒙古音乐之声
+https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",宁夏音乐广播
+https://satellitepull.cnr.cn/live/wxnxyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",寧波动感105 FM105.2
+http://ls.qingting.fm/live/3047946.m3u8
+#EXTINF:-1 group-title="音乐广播",青岛摩登音乐调频
+http://video11.qtv.com.cn/zhibo886/manifest.m3u8
+#EXTINF:-1 group-title="音乐广播",青岛音体广播
+http://video11.qtv.com.cn/zhiboytgb-sd/manifest.m3u8
+#EXTINF:-1 group-title="音乐广播",青海交通音乐广播
+https://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",清晨音乐台
+https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac
+#EXTINF:-1 group-title="音乐广播",山东经典音乐广播
+https://satellitepull.cnr.cn/live/wxsdshxxgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",山东生活广播 MyFM FM105
+http://ls.qingting.fm/live/60260.m3u8
+#EXTINF:-1 group-title="音乐广播",山东音乐广播
+https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",陕西青少广播·好听1055
+https://satellitepull.cnr.cn/live/wxsxxqcgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",陕西音乐广播
+https://satellitepull.cnr.cn/live/wxsxxyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",上海经典金曲广播 FM103.7
+https://lhttp-hw.qtfm.cn/live/273/64k.mp3
+#EXTINF:-1 group-title="音乐广播",上海经典音乐广播 FM94.7
+https://lhttp-hw.qtfm.cn/live/267/64k.mp3
+#EXTINF:-1 group-title="音乐广播",上海流行音乐广播 动感101 FM101.7
+https://ls-hw.qtfm.cn/live/274/64k.m3u8?format=aac
+#EXTINF:-1 group-title="音乐广播",深圳飞扬971
+https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",深圳飞扬音乐971
+http://ls.qingting.fm/live/1271.m3u8
+#EXTINF:-1 group-title="音乐广播",深圳生活942
+https://satellitepull.cnr.cn/live/wxszsjcgb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",苏州都市音乐广播
+http://audio-live.radio.cn/live/szyy1/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",太原音乐广播 FM102.6
+http://ls.qingting.fm/live/1185.m3u8
+#EXTINF:-1 group-title="音乐广播",天籁之音 - 经典正流行
+http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
+#EXTINF:-1 group-title="音乐广播",天籁之音 - Hi-Fi Radio
+http://play-radio-stream3.hndt.com/now/JxkyN5mR/chunklist.m3u8
+#EXTINF:-1 group-title="音乐广播",听云音乐台
+https://m.tyradio.uk/radio.mp3
+#EXTINF:-1 group-title="音乐广播",潍坊音乐优生活 FM90.8
+http://ls.qingting.fm/live/4865.m3u8
+#EXTINF:-1 group-title="音乐广播",温州私家车音乐广播 FM100.3
+http://ls.qingting.fm/live/23865.m3u8
+#EXTINF:-1 group-title="音乐广播",西安音乐广播 FM93.1
+http://ls.qingting.fm/live/1612.m3u8
+#EXTINF:-1 group-title="音乐广播",襄阳音乐广播
+http://ls.qingting.fm/live/5057.m3u8
+#EXTINF:-1 group-title="音乐广播",云梦音乐台
+https://lhttp.qtfm.cn/live/20500187/64k.mp3
+#EXTINF:-1 group-title="音乐广播",云南音乐广播
+https://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",浙江动听(音乐调频) FM96.8
+http://ls.qingting.fm/live/4866.m3u8
+#EXTINF:-1 group-title="音乐广播",浙江音乐调频·动听968
+https://satellitepull.cnr.cn/live/wxzj968/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",珠海电台交通音乐875
+http://ls.qingting.fm/live/1275.m3u8
+#EXTINF:-1 group-title="音乐广播",Anison动漫音乐台
+http://pool.anison.fm:9000/AniSonFM(320)?
+#EXTINF:-1 group-title="音乐广播",AsiaFM 亚洲经典台
+http://goldfm.cn:8000/goldfm
+#EXTINF:-1 group-title="音乐广播",AsiaFM 亚洲热歌台
+http://hot.asiafm.net:8000/asiafm
+#EXTINF:-1 group-title="音乐广播",AsiaFM 亚洲粤语台
+http://yyt.asiafm.net:8000/asiafm
+#EXTINF:-1 group-title="音乐广播",AsiaFM HD音樂臺
+http://asiafm.hk:8000/asiahd
+#EXTINF:-1 group-title="音乐广播",AsiaFM亚洲天空台
+http://funradio.cn:8000/funradio
+#EXTINF:-1 group-title="音乐广播",AsiaFM亚洲音乐台(新)
+https://live.xmcdn.com/live/764/64.m3u8
+#EXTINF:-1 group-title="音乐广播",Big B Radio亚洲音乐台
+https://antares.dribbcast.com/proxy/apop?mp=/s
+#EXTINF:-1 group-title="音乐广播",CRI HIT FM (广州)
+https://satellitepull.cnr.cn/live/wxhitfm/playlist.m3u8
+#EXTINF:-1 group-title="音乐广播",HardBestFM-Hardcore
+https://fm.hardbest.cn/listen/hardcore/radio.mp3
+#EXTINF:-1 group-title="音乐广播",Shanghai FM 101 上海动感101
+https://lhttp.qingting.fm/live/274/64k.mp3
+#EXTINF:-1 group-title="网络电台·播客",安徽小说评书广播
+https://lhttp.qtfm.cn/live/1951/64k.mp3
+#EXTINF:-1 group-title="网络电台·播客",德云社相声合集
+https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fyqawwmweq8mtv
+#EXTINF:-1 group-title="网络电台·播客",故事广播-阿基米德故事会
+https://lhttp.qtfm.cn/live/20500182/64k.mp3
+#EXTINF:-1 group-title="网络电台·播客",国际新闻
+https://lhttp.qtfm.cn/live/20500172/64k.mp3
+#EXTINF:-1 group-title="网络电台·播客",军事新闻
+https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8
+#EXTINF:-1 group-title="网络电台·播客",历史档案
+https://rscdn.ajmide.com/r_3179/nglive_3179.m3u8
+#EXTINF:-1 group-title="网络电台·播客",馒头说·历史的温度
+https://rscdn.ajmide.com/r_3172/nglive_3172.m3u8
+#EXTINF:-1 group-title="网络电台·播客",社会新闻
+https://rscdn.ajmide.com/r_3098/nglive_3098.m3u8
+#EXTINF:-1 group-title="网络电台·播客",台海新闻
+https://rscdn.ajmide.com/r_3133/nglive_3133.m3u8
+#EXTINF:-1 group-title="网络电台·播客",新闻听天下
+https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
+#EXTINF:-1 group-title="网络电台·播客",刑警803
+https://rscdn.ajmide.com/r_3827/ng3827.m3u8
+#EXTINF:-1 group-title="网络电台·播客",REPLAY NEWS - 中文 每5分钟播报一次新闻的电台
+https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3
+#EXTINF:-1 group-title="港台·境外",阿里郎电台(音频)
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/arirang_3ch_audio/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",法国国际广播电台
+https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
+#EXTINF:-1 group-title="港台·境外",飞碟电台
+http://stream.rcs.revma.com/em90w4aeewzuv
+#EXTINF:-1 group-title="港台·境外",飞特电台
+https://phate.io/listen.ogg
+#EXTINF:-1 group-title="港台·境外",好FM
+https://22283.live.streamtheworld.com/HAO_963AAC.aac
+#EXTINF:-1 group-title="港台·境外",美国之音
+https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",全国治安交通网
+http://stream.pbs.gov.tw:1935/live/mp3:PBS/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",台北广播电台AM1134
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",台北广播电台FM93.1
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",台湾古典音乐台
+http://59.120.88.155:8000/live.mp3
+#EXTINF:-1 group-title="港台·境外",太阳电台
+http://211.20.119.102:8081
+#EXTINF:-1 group-title="港台·境外",正义电台
+http://211.20.119.103:8081
+#EXTINF:-1 group-title="港台·境外",中广流行网
+http://stream.rcs.revma.com/aw9uqyxy2tzuv
+#EXTINF:-1 group-title="港台·境外",中广新闻网
+http://stream.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:-1 group-title="港台·境外",中广音乐网
+http://stream.rcs.revma.com/ks4vsmg3qtzuv
+#EXTINF:-1 group-title="港台·境外",中華衛視 Radio
+https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fmqk26vrxshstv
+#EXTINF:-1 group-title="港台·境外",A-line Radio 网路音乐台
+http://radio.apple-line.com:987/radio-data/alinePlayer.php
+#EXTINF:-1 group-title="港台·境外",BBC News
+https://utulsa.streamguys1.com/KWGSHD3-MP3
+#EXTINF:-1 group-title="港台·境外",CAPITAL 958
+https://19183.live.streamtheworld.com/CAPITAL958FM_PREM.aac
+#EXTINF:-1 group-title="港台·境外",Capital FM
+http://22893.live.streamtheworld.com:3690/CAPITAL958FMAAC.aac
+#EXTINF:-1 group-title="港台·境外",CGTN - English
+https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
+#EXTINF:-1 group-title="港台·境外",CityFM|城市广播
+http://fm929.cityfm.tw:8080/929.mp3
+#EXTINF:-1 group-title="港台·境外",CityFM|台北健康
+http://fm901.cityfm.tw:8080/901.mp3
+#EXTINF:-1 group-title="港台·境外",CityFM|台南之音
+http://fm971.cityfm.tw:8080/971.mp3
+#EXTINF:-1 group-title="港台·境外",CNA 938
+https://14033.live.streamtheworld.com/938NOW_PREM.aac
+#EXTINF:-1 group-title="港台·境外",DRHK
+http://ice.digitalradiohk.net:8000/drhk
+#EXTINF:-1 group-title="港台·境外",Fenghuang
+http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+#EXTINF:-1 group-title="港台·境外",Fred Film Radio(中文)
+https://s10.webradio-hosting.com/proxy/fredradiocn/stream
+#EXTINF:-1 group-title="港台·境外",Gold FM
+http://22903.live.streamtheworld.com:3690/GOLD905_PREM.aac
+#EXTINF:-1 group-title="港台·境外",Hao FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963.mp3
+#EXTINF:-1 group-title="港台·境外",HIT FM台北之音
+https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8
+#EXTINF:-1 group-title="港台·境外",KBS韩国国际广播电台
+https://api.xmgspace.me/api/kbs-stream/
+#EXTINF:-1 group-title="港台·境外",Kiss Radio
+http://api.kiss.com.tw/test/hichannel2.php?api=2
+#EXTINF:-1 group-title="港台·境外",LOVE 972
+https://14033.live.streamtheworld.com/LOVE972FM_PREM.aac
+#EXTINF:-1 group-title="港台·境外",M-Radio全国广播
+http://stream.rcs.revma.com/044q61ha7a0uv/hls.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | CPR
+https://stream2.cprnetwork.org/2198_256.aac/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | GPB
+http://gpb-hls.streamguys1.com/itunes256/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | KPBS
+http://kpbs-wowza.streamguys1.com/live/smil:kpbs.smil/live/kpbs256kaac.stream/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | KQED
+http://hls.kqed.org/kqed/256/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | KWMU
+http://kwmu-flash.streamguys1.com/live/smil:kwmu1.smil/live/kwmu1-256k.stream/playlist.m3u8
+#EXTINF:-1 group-title="港台·境外",n p r | MPR News
+http://nis.stream.publicradio.org/nis.mp3
+#EXTINF:-1 group-title="港台·境外",n p r | WBEZ
+http://stream.wbez.org/wbezlinear
+#EXTINF:-1 group-title="港台·境外",n p r | WOSU
+http://wosu.streamguys1.com/NPR_256
+#EXTINF:-1 group-title="港台·境外",News98新闻台
+http://stream.rcs.revma.com/55tyxsy4qtzuv
+#EXTINF:-1 group-title="港台·境外",NPR News
+http://npr-ice.streamguys1.com/live.mp3
+#EXTINF:-1 group-title="港台·境外",Power FM
+https://crystalout.surfernetwork.com:8001/KVSP_MP3
+#EXTINF:-1 group-title="港台·境外",UFM 1003
+https://22243.live.streamtheworld.com/UFM_1003AAC_SC
+#EXTINF:-1 group-title="港台·境外",VOCALO
+https://stream.wbez.org/vocalolinear
+#EXTINF:-1 group-title="港台·境外",YES 933
+https://22393.live.streamtheworld.com/YES933_PREM.aac
