@@ -113,7 +113,7 @@
     "www.72418.com",
     "lf1-cdn-tos.bytegoofy.com/obj/tos-cn-i-dy/",
     "ts1.yhzybf.com",
-    "8XVYoBgJ",
+    "8xvyobgj",
     "ppvod-ad-injected"
   ],
   "rules": [
@@ -170,7 +170,13 @@
     }
   ],
   "doh": [
-    "https://doh.pub/dns-query",
-    "https://dns.alidns.com/dns-query"
+    {
+      "name": "腾讯",
+      "url": "https://doh.pub/dns-query"
+    },
+    {
+      "name": "阿里",
+      "url": "https://dns.alidns.com/dns-query"
+    }
   ]
 }
