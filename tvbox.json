@@ -1,5 +1,5 @@
 {
-  "notice": "本配置收录樱花、量子、百度、魔都、1080 五个资源站，已适配 q215613905/TVBoxOS 首页分类，并内置 HLS 广告切片过滤与广告域名屏蔽规则。",
+  "notice": "精选版：量子/光速/红牛/豪华/天涯/最大/无尽/优酷/百度/魔都 十个采集站 + 樱花资源(JS爬虫) + 1080备用。已适配 q215613905/TVBoxOS 首页分类，展示各站全部原始分类，并内置广告域名与 HLS 切片过滤。",
   "warningText": "所有资源均来自第三方公开采集接口，仅供学习交流，请于24小时内删除。",
   "sites": [
     {
@@ -9,162 +9,97 @@
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/luzheng153/mytv-sources/refs/heads/main/yhzy.js?v=2",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "犯罪片",
-        "纪录片",
-        "动画电影",
-        "国产剧",
-        "香港剧",
-        "台湾剧",
-        "韩国剧",
-        "日本剧",
-        "欧美剧",
-        "海外剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日本动漫",
-        "欧美动漫",
-        "海外动漫"
-      ]
+      "filterable": 1
     },
     {
       "key": "lzzy",
       "name": "量子资源",
       "type": 1,
-      "api": "http://lzizy.net/api.php/provide/vod/?ac=list",
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "电影解说",
-        "足球",
-        "篮球",
-        "网球",
-        "斯诺克",
-        "预告片",
-        "短剧",
-        "动画片",
-        "AI漫剧"
-      ]
+      "filterable": 1
+    },
+    {
+      "key": "gszy",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hnzy",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hhzy",
+      "name": "豪华资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "tzzy",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "zdzy",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wjzy",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/?ac=list",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "ykzy",
+      "name": "优酷资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "bdzy",
       "name": "百度资源",
       "type": 1,
-      "api": "https://bdzy1.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "大陆剧",
-        "欧美剧",
-        "韩剧",
-        "日剧",
-        "港澳剧",
-        "台湾剧",
-        "泰剧",
-        "其他剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "动画电影",
-        "体育赛事",
-        "ai短剧"
-      ]
+      "filterable": 1
     },
     {
       "key": "mdzy",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "惊悚片",
-        "家庭片",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "记录片",
-        "短片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "动漫电影",
-        "短剧",
-        "足球",
-        "AI漫剧"
-      ]
+      "filterable": 1
     },
     {
       "key": "zy1080",
@@ -249,10 +184,8 @@
       "name": "量子广告",
       "hosts": [
         "lzcdn",
-        "cdnlz",
-        "vip.lz",
-        "hd.lz",
-        "lzizy"
+        "lzzy",
+        "lziapi"
       ],
       "regex": [
         "# ppvod-ad-injected[^\\r\\n]*\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n[\\s\\S]*?#EXT-X-DISCONTINUITY\\r?\\n",
@@ -276,6 +209,7 @@
       "name": "魔都广告",
       "hosts": [
         "modujx",
+        "moduapi",
         "moduzy",
         "mdzy"
       ],
@@ -292,6 +226,28 @@
         "1080zyku"
       ],
       "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}#EXT-X-DISCONTINUITY\\r?\\n",
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}(?=#EXT-X-ENDLIST)"
+      ]
+    },
+    {
+      "name": "新版采集站通用去广告",
+      "hosts": [
+        "gsuus",
+        "gszyi",
+        "bfvvs",
+        "ymuuy",
+        "hhuus",
+        "hhwenjian",
+        "tyyszywvod",
+        "zuidazym3u8",
+        "ppqrrs",
+        "ukubf8",
+        "bdzybf",
+        "modujx"
+      ],
+      "regex": [
+        "# ppvod-ad-injected[^\\r\\n]*\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n[\\s\\S]*?#EXT-X-DISCONTINUITY\\r?\\n",
         "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}#EXT-X-DISCONTINUITY\\r?\\n",
         "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXT-X-KEY:[^\\r\\n]*\\r?\\n)?(?:#EXTINF:[^\\r\\n]*\\r?\\n[^#\\r\\n]+\\r?\\n){1,8}(?=#EXT-X-ENDLIST)"
       ]
