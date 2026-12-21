@@ -1,0 +1,30 @@
+{
+  "notice": "TVBoxOS 点播+直播配置：点播为「全盘搜4K(夸克)」夸克网盘 JS 源（search/detail/play 已适配 TVBoxOS）；直播使用你指定的 live.m3u。点播播放必须填写夸克 Cookie：可直接改下方 ext 里的 quark_cookie 占位值，或在模块首页的环境变量 Cookies 分区填 quark_cookie；不填只能搜索/看目录，不能播放。quanpan_tvboxos.js 需与本配置文件放在同一目录（同一仓库根目录亦可），api 的相对路径会按配置地址解析。",
+  "warningText": "点播资源为第三方网盘搜索结果索引，仅供个人学习交流，请于24小时内删除。",
+  "sites": [
+    {
+      "key": "QuanPan4K",
+      "name": "全盘搜4K·夸克",
+      "type": 3,
+      "api": "./quanpan_tvboxos.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "playerType": 1,
+      "ext": "{\"quark_cookie\":\"\"}"
+    }
+  ],
+  "lives": [
+    {
+      "name": "直播",
+      "type": 0,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/luzheng153/mytv-sources/refs/heads/main/live.m3u",
+      "playerType": 1,
+      "epg": ""
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "spider": "",
+  "wallpaper": ""
+}
