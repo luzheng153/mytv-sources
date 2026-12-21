@@ -44,13 +44,11 @@ function play(flag, id, flags) {
     });
 }
 
-function __jsEvalReturn() {
-    return {
-        init: init,
-        home: home,
-        category: category,
-        detail: detail,
-        search: search,
-        play: play
-    };
-}
+export default {
+    init: init,
+    home: home,
+    category: category,
+    detail: detail,
+    search: search,
+    play: play
+};

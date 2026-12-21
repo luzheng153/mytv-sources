@@ -6,7 +6,7 @@
       "key": "yhzy",
       "name": "樱花资源",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/luzheng153/mytv-sources/refs/heads/main/yhzy.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/luzheng153/mytv-sources/refs/heads/main/yhzy.js?v=2",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
