@@ -188,5 +188,7 @@ https://22243.live.streamtheworld.com/UFM_1003AAC_SC
 https://stream.wbez.org/vocalolinear
 #EXTINF:-1 group-title="音乐广播",YES 933
 https://22393.live.streamtheworld.com/YES933_PREM.aac
+#EXTINF:-1 group-title="音乐广播",Anison动漫音乐台
+http://pool.anison.fm:9000/AniSonFM(320)?
 #EXTINF:-1 group-title="音乐广播",AnimeAMAZE (192K MP3)
 http://icecast.d3mediaproductions.com:8000/AnimeAMAZE192
